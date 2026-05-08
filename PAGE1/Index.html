@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="Index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="login-container">
+
+    <div class="img-container">
+        <img src="login photo.jpg" alt="Login Photo">
+    </div>
+
+    <div class="login-writeup">
+        <h3>Create an Account</h3>
+        <p>Already have an account? <span>Log In</span></p>
+<form>
+    <input type="text" name="firstName" placeholder="First Name" required>
+    <input type="text" name="lastName" placeholder="Last Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+
+    <div class="password-container">
+        <input type="password" id="password" name="password" placeholder="Password" required>
+        <i class="fa-solid fa-eye" id="togglePassword"></i>
+    </div>
+
+    <label>
+        <input type="checkbox">
+        I agree to the <span>Terms & Conditions</span>
+    </label>
+
+    <button type="submit">Create an account</button>
+</form>
+
+
+        <button class="google-btn"> <i class="fa-brands fa-google"></i> Continue with Google</button>
+        <button class="facebook-btn"> <i class="fa-brands fa-facebook"></i> Continue with Facebook</button>
+    </div>
+
+</div>
+
+
+
+
+
+<script src="Index.js"></script>
+</body>
+</html>
